@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Daily Tech News</title>
+
+<style>
+
+/* BODY */
+
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: black;
+  color:white;
+}
+
+/* HEADER */
+
+header{
+  background:black;
+  padding:15px;
+  text-align:center;
+  font-size:30px;
+  font-weight:bold;
+  position:sticky;
+  top:0;
+}
+
+/* NAVBAR */
+
+nav{
+  background:#111;
+  padding:10px;
+  text-align:center;
+}
+
+/* DROPDOWN */
+
+.dropdown{
+  position:relative;
+  display:inline-block;
+}
+
+.dropbtn{
+  background:crimson;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  cursor:pointer;
+}
+
+.dropdown-content{
+  display:none;
+  position:absolute;
+  background:white;
+  min-width:150px;
+}
+
+.dropdown-content a{
+  display:block;
+  color:black;
+  padding:10px;
+  text-decoration:none;
+}
+
+.dropdown-content a:hover{
+  background:crimson;
+  color:white;
+}
+
+.dropdown:hover .dropdown-content{
+  display:block;
+}
+
+/* NEWS CONTAINER */
+
+.container{
+  padding:20px;
+}
+
+/* NEWS BOXES */
+
+.news{
+  border:2px solid white;
+  padding:20px;
+  margin:20px;
+  display:inline-block;
+  width:300px;
+  background:black;
+}
+
+/* RELATIVE */
+
+.relative{
+  position:relative;
+  left:20px;
+}
+
+/* ABSOLUTE */
+
+.absolute-container{
+  position:relative;
+  border:2px solid white;
+  height:200px;
+  margin:20px;
+}
+
+.absolute-box{
+  position:absolute;
+  bottom:10px;
+  right:10px;
+  background:red;
+  padding:10px;
+}
+
+/* FIXED */
+
+.fixed-ad{
+  position:fixed;
+  top:100px;
+  right:10px;
+  background:yellow;
+  color:black;
+  padding:10px;
+}
+
+/* HIDDEN ELEMENT */
+
+.hidden{
+  display:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>Daily Tech News</header>
+
+<nav>
+
+<div class="dropdown">
+<button class="dropbtn">Categories</button>
+
+<div class="dropdown-content">
+<a href="#">Technology</a>
+<a href="#">AI</a>
+<a href="#">Gaming</a>
+<a href="#">Science</a>
+</div>
+
+</div>
+
+</nav>
+
+<div class="container">
+
+<div class="news">
+<h3>AI Revolution</h3>
+<p>Artificial Intelligence is transforming industries with automation and advanced data analysis.</p>
+</div>
+
+<div class="news relative">
+<h3>Cyber Security</h3>
+<p>Companies are investing heavily in cyber security to protect data and systems.</p>
+</div>
+
+<div class="news">
+<h3>Space Technology</h3>
+<p>Private companies are leading innovations in space travel and satellite technology.</p>
+</div>
+
+</div>
+
+<div class="absolute-container">
+<p>This container shows absolute positioning.</p>
+
+<div class="absolute-box">
+Breaking News
+</div>
+
+</div>
+
+<p class="hidden">This paragraph is hidden using display:none</p>
+
+<div class="fixed-ad">
+Ad Space
+</div>
+
+</body>
+</html>
